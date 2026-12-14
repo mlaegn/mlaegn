@@ -15,7 +15,7 @@
 </p>
 
 <p align="center"><!-- languages:start -->
-  <samp>Python · TypeScript · SQL · JavaScript · Rust · Go</samp>
+  <samp>Python · TypeScript · SQL · Rust · JavaScript · Go</samp>
   <!-- languages:end --></p>
 
 <br/>
